@@ -24,11 +24,11 @@ import com.ruoyi.system.service.ISysDeptService;
 
 /**
  * 部门信息
- * 
+ *
  * @author ruoyi
  */
 @RestController
-@RequestMapping("/system/dept")
+@RequestMapping("/admins/system/dept")
 public class SysDeptController extends BaseController
 {
     @Autowired

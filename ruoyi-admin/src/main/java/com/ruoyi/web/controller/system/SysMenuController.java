@@ -23,11 +23,11 @@ import com.ruoyi.system.service.ISysMenuService;
 
 /**
  * 菜单信息
- * 
+ *
  * @author ruoyi
  */
 @RestController
-@RequestMapping("/system/menu")
+@RequestMapping("admins/system/menu")
 public class SysMenuController extends BaseController
 {
     @Autowired

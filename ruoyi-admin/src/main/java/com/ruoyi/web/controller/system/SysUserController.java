@@ -34,11 +34,11 @@ import com.ruoyi.system.service.ISysUserService;
 
 /**
  * 用户信息
- * 
+ *
  * @author ruoyi
  */
 @RestController
-@RequestMapping("/system/user")
+@RequestMapping("admins/system/user")
 public class SysUserController extends BaseController
 {
     @Autowired

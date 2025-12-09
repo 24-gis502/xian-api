@@ -21,11 +21,11 @@ import com.ruoyi.system.service.ISysOperLogService;
 
 /**
  * 操作日志记录
- * 
+ *
  * @author ruoyi
  */
 @RestController
-@RequestMapping("/monitor/operlog")
+@RequestMapping("/admins/monitor/operlog")
 public class SysOperlogController extends BaseController
 {
     @Autowired

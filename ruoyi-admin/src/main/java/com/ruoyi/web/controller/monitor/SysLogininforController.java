@@ -22,11 +22,11 @@ import com.ruoyi.system.service.ISysLogininforService;
 
 /**
  * 系统访问记录
- * 
+ *
  * @author ruoyi
  */
 @RestController
-@RequestMapping("/monitor/logininfor")
+@RequestMapping("/admins/monitor/logininfor")
 public class SysLogininforController extends BaseController
 {
     @Autowired
